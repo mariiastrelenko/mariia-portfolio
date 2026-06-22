@@ -19,19 +19,30 @@ function HomePage() {
           </p>
 
           <div className="actions">
-            <a className="btn primary" href="#projects">
-              View Projects
-            </a>
-            <a className="btn" href="#">
-              Download CV
-            </a>
-            <a className="btn" href="#">
-              LinkedIn
-            </a>
-            <a className="btn" href="#">
-              GitHub
-            </a>
-          </div>
+              <a className="btn primary" href="#projects">
+                View Projects
+              </a>
+
+              <a className="btn" href="/files/Mariia_Strelenko_CV.pdf" target="_blank">
+                Download CV
+              </a>
+
+              <a
+                className="btn"
+                href="https://www.linkedin.com/in/mariiastrelenko"
+                target="_blank"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                className="btn"
+                href="https://github.com/mariiastrelenko"
+                target="_blank"
+              >
+                GitHub
+              </a>
+            </div>
         </div>
       </section>
 
