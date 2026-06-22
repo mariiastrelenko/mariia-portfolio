@@ -94,7 +94,7 @@ export const projects = [
       label: "Optimized EV Charging Infrastructure",
       description:
         "Spatial clustering and MILP optimization used to identify where slow and fast chargers should be placed.",
-      image: null,
+      image: "/images/ev-optimized-map.png",
       imageAlt: "EV charging station optimization map visual",
     },
 
@@ -180,7 +180,7 @@ export const projects = [
       label: "Online Reactions as Business Signals",
       description:
         "Sentiment shifts, platform discussions, and social media features used to predict movie financial performance.",
-      image: null,
+      image: "/images/box-office-sentiment-shift.png",
       imageAlt: "Box office prediction social media analytics visual",
     },
 
@@ -266,11 +266,11 @@ export const projects = [
     link: "/projects/sales-volume-prediction",
 
     visual: {
-      label: "Sales Forecasting Workflow",
-      description:
-        "Feature engineering, time-based validation, and model comparison used to predict product-level sales.",
-      image: null,
-      imageAlt: "Sales volume prediction machine learning workflow visual",
+    label: "Post-COVID Sales Adjustment",
+    description:
+        "A targeted adjustment treated 2020 as an outlier and aligned forecasts with expected post-COVID sales trajectories.",
+    image: "/images/sales-covid-adjustment.png",
+    imageAlt: "Observed versus adjusted sales trend for sales volume prediction project",
     },
 
     highlights: [
