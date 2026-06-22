@@ -106,6 +106,26 @@ function ProjectPage() {
             </section>
           )}
 
+          {project.materials && (
+            <section className="project-materials">
+                <h2>Project Materials</h2>
+
+                <div className="materials-list">
+                {project.materials.map((material) => (
+                    <a
+                    className="material-link"
+                    href={material.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    key={material.label}
+                    >
+                    {material.label} →
+                    </a>
+                ))}
+                </div>
+            </section>
+            )}
+
           {project.overview && (
             <Section title="Project Overview">
               <p>{project.overview}</p>

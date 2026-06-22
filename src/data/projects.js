@@ -33,6 +33,17 @@ export const projects = [
       },
     ],
 
+    materials: [
+      {
+        label: "View Thesis",
+        href: "/files/llm-thesis.pdf",
+      },
+      {
+        label: "View Presentation",
+        href: "/files/llm-presentation.pdf",
+      },
+    ],
+
     meta: [
       "Master’s thesis by Mariia Strelenko and Tibo Goemaere",
       "Ghent University",
@@ -113,6 +124,17 @@ export const projects = [
         label: "Business result",
         title: "100% estimated demand coverage",
         text: "The MILP model allocated slow and fast chargers while considering infrastructure feasibility, capacity constraints, and profitability.",
+      },
+    ],
+
+    materials: [
+      {
+        label: "View Report",
+        href: "/files/ev-report.pdf",
+      },
+      {
+        label: "View Presentation",
+        href: "/files/ev-presentation.pdf",
       },
     ],
 
@@ -202,6 +224,13 @@ export const projects = [
       },
     ],
 
+    materials: [
+      {
+        label: "View Presentation",
+        href: "/files/box-office-presentation.pdf",
+      },
+    ],
+
     meta: [
       "Group project, Ghent University",
       "Social Media and Web Analytics",
@@ -266,11 +295,12 @@ export const projects = [
     link: "/projects/sales-volume-prediction",
 
     visual: {
-    label: "Post-COVID Sales Adjustment",
-    description:
+      label: "Post-COVID Sales Adjustment",
+      description:
         "A targeted adjustment treated 2020 as an outlier and aligned forecasts with expected post-COVID sales trajectories.",
-    image: "/images/sales-covid-adjustment.png",
-    imageAlt: "Observed versus adjusted sales trend for sales volume prediction project",
+      image: "/images/sales-covid-adjustment.png",
+      imageAlt:
+        "Observed versus adjusted sales trend for sales volume prediction project",
     },
 
     highlights: [
@@ -288,6 +318,17 @@ export const projects = [
         label: "Business insight",
         title: "Adjusted the forecast for post-COVID reality",
         text: "Helped identify that 2020 behaved unusually and supported an adjustment so predictions better reflected expected post-COVID sales patterns.",
+      },
+    ],
+
+    materials: [
+      {
+        label: "View Report",
+        href: "/files/sales-report.pdf",
+      },
+      {
+        label: "View Poster",
+        href: "/files/sales-poster.pdf",
       },
     ],
 
