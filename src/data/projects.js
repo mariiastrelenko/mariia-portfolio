@@ -11,7 +11,7 @@ export const projects = [
       label: "Text-to-SQL Benchmarking Pipeline",
       description:
         "A reusable evaluation workflow comparing LLM-generated SQL outputs against gold-standard SQL results.",
-      image: null,
+      image: "/images/llm-pipeline.png",
       imageAlt: "Text-to-SQL benchmarking pipeline visual",
     },
 

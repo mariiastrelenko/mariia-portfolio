@@ -391,3 +391,21 @@
     grid-template-columns: 1fr;
   }
 }
+
+.project-visual:has(.project-visual-image) {
+  min-height: auto;
+  padding: 0;
+  background: transparent;
+}
+
+.project-visual:has(.project-visual-image)::before,
+.project-visual:has(.project-visual-image)::after {
+  display: none;
+}
+
+.project-visual-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 36px;
+}
